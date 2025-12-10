@@ -2,4 +2,4 @@
 This a simple calculator i built on java 
 
 ## This program uses:
-- Uses Scanner to read user
+- Uses Scanner to read user input
